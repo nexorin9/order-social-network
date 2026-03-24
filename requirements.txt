@@ -1,0 +1,6 @@
+pytest
+networkx
+pandas
+python-dotenv
+openai
+rich
